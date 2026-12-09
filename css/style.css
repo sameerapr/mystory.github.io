@@ -1,0 +1,637 @@
+/* ==========================================================================
+   මාගේ ජීවිතය..... — Catalog & Episode Directory Theme
+   100% Pure HTML5 & CSS3 (Zero JavaScript Dependencies)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Noto+Serif+Sinhala:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-page: #F4F2EE;
+  --bg-surface: #FFFFFF;
+  --bg-dark: #1A1724;
+  --bg-dark-elevated: #262234;
+  --ink-primary: #18181B;
+  --ink-body: #27272A;
+  --ink-muted: #64646E;
+  --ink-on-dark: #F8FAFC;
+  --ink-on-dark-muted: #CBD5E1;
+  --accent: #D9532F;
+  --accent-hover: #B83E1E;
+  --accent-soft: #FFF0EB;
+  --gold: #F59E0B;
+  --border: #E4E0D8;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --font-serif: 'Noto Serif Sinhala', Georgia, serif;
+  --font-sans: 'Noto Sans Sinhala', -apple-system, sans-serif;
+  --max-w: 1220px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-body);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* --- Top Dark Catalog Header --- */
+.catalog-header {
+  background: var(--bg-dark);
+  color: var(--ink-on-dark);
+  border-bottom: 1px solid var(--border-dark);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink-on-dark);
+}
+
+.brand-mark {
+  background: var(--accent);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.top-nav a {
+  color: var(--ink-on-dark-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+}
+
+.top-nav a:hover,
+.top-nav a.active {
+  color: #FFFFFF;
+  background: var(--bg-dark-elevated);
+}
+
+/* --- Category Filter Strip (Pure CSS Anchor Links) --- */
+.category-strip {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.category-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.category-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-right: 4px;
+}
+
+.cat-chip {
+  display: inline-block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-body);
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  padding: 5px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.cat-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* --- Featured Hero Spotlight --- */
+.hero-spotlight {
+  background: linear-gradient(135deg, #181524 0%, #2B1D2E 55%, #4A2422 100%);
+  color: var(--ink-on-dark);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.hero-grid {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 44px 24px;
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.spotlight-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  letter-spacing: 0.03em;
+}
+
+.hero-text h1 {
+  font-family: var(--font-serif);
+  font-size: 2.35rem;
+  line-height: 1.32;
+  margin-bottom: 14px;
+  color: #FFFFFF;
+}
+
+.hero-text p {
+  color: var(--ink-on-dark-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  max-width: 600px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-accent {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 11px 22px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-accent:hover {
+  background: var(--accent-hover);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.hero-poster-box {
+  max-width: 280px;
+  justify-self: center;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid rgba(245, 158, 11, 0.45);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.hero-poster-box img {
+  width: 100%;
+  aspect-ratio: 3 / 4.2;
+  object-fit: cover;
+}
+
+/* --- Main Catalog Container --- */
+.catalog-main {
+  flex: 1;
+  max-width: var(--max-w);
+  width: 100%;
+  margin: 0 auto;
+  padding: 36px 24px 80px;
+}
+
+/* --- Section Header Row (Catalog Style) --- */
+.section-row-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 10px;
+  margin-bottom: 22px;
+  margin-top: 36px;
+}
+
+.section-row-header:first-child {
+  margin-top: 0;
+}
+
+.section-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-bar-mark {
+  width: 5px;
+  height: 22px;
+  border-radius: 4px;
+  background: var(--accent);
+}
+
+.section-row-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.see-all-link {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.see-all-link:hover {
+  text-decoration: underline;
+}
+
+/* --- Poster Grid Cards (4-Column Responsive Catalog) --- */
+.poster-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.poster-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.poster-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(24, 24, 27, 0.1);
+  border-color: var(--accent);
+}
+
+.poster-thumb {
+  position: relative;
+  aspect-ratio: 3 / 4.1;
+  background: var(--bg-dark);
+  overflow: hidden;
+}
+
+.poster-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.poster-card:hover .poster-thumb img {
+  transform: scale(1.04);
+}
+
+.year-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(24, 23, 36, 0.88);
+  color: #FDE68A;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 5px;
+}
+
+.status-tag {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 5px;
+}
+
+.poster-info {
+  padding: 14px 16px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.poster-info h3 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+
+.poster-meta {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+/* --- Story Series Detail & Chapter Grid (stories/.../index.html) --- */
+.breadcrumb {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.series-banner {
+  background: var(--bg-dark);
+  color: var(--ink-on-dark);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 28px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.series-banner-poster {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-dark);
+}
+
+.series-banner-poster img {
+  width: 100%;
+  aspect-ratio: 3 / 4.1;
+  object-fit: cover;
+}
+
+.series-banner-info h1 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.series-banner-info p {
+  color: var(--ink-on-dark-muted);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+/* --- Chapter Reading Page (parichchedaya-XX.html) --- */
+.reader-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 80px;
+}
+
+.chapter-sheet {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 44px 48px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.chapter-head {
+  text-align: center;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.chapter-series-link {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 4px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.chapter-head h1 {
+  font-family: var(--font-serif);
+  font-size: 1.95rem;
+  color: var(--ink-primary);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.chapter-sub {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.story-prose {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 2.0;
+  color: var(--ink-body);
+}
+
+.story-prose p {
+  margin-bottom: 1.65em;
+  text-align: justify;
+}
+
+.story-prose p:first-of-type::first-letter {
+  font-size: 3.2rem;
+  float: left;
+  line-height: 0.95;
+  padding-right: 12px;
+  padding-top: 4px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.chapter-nav-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.chapter-nav-btn {
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  text-decoration: none;
+  color: var(--ink-primary);
+  transition: all 0.2s ease;
+}
+
+.chapter-nav-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.chapter-nav-btn.next {
+  text-align: right;
+}
+
+.chapter-nav-btn.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.nav-small {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.nav-strong {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* --- Footer --- */
+.site-footer {
+  background: var(--bg-dark);
+  color: var(--ink-on-dark-muted);
+  padding: 36px 24px;
+  margin-top: auto;
+  font-size: 0.88rem;
+}
+
+.footer-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-inner a {
+  color: #FDE68A;
+  text-decoration: none;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 980px) {
+  .poster-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-poster-box {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 640px) {
+  .series-banner {
+    grid-template-columns: 1fr;
+  }
+  .series-banner-poster {
+    max-width: 180px;
+  }
+  .chapter-sheet {
+    padding: 28px 20px;
+  }
+  .chapter-nav-bar {
+    grid-template-columns: 1fr;
+  }
+  .chapter-nav-btn.next {
+    text-align: left;
+  }
+}
