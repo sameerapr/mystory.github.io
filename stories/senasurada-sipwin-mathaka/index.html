@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>සෙනසුරාදා සිප්වින් මතක... | මාගේ ජීවිතය.....</title>
   <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    /* Overrides for text-only cards and banner without images */
+    .series-banner {
+      grid-template-columns: 1fr;
+    }
+    .card-badges {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .card-badges .year-tag,
+    .card-badges .status-tag {
+      position: static;
+      display: inline-block;
+    }
+  </style>
 </head>
 <body>
 
@@ -27,9 +43,6 @@
     </nav>
 
     <section class="series-banner">
-      <div class="series-banner-poster">
-        <img src="../../images/sipwin-poster.svg" alt="සෙනසුරාදා සිප්වින් මතක">
-      </div>
       <div class="series-banner-info">
         <span class="spotlight-badge">කතා මාලාව 01</span>
         <h1>සෙනසුරාදා සිප්වින් මතක...</h1>
@@ -47,39 +60,42 @@
     <div class="poster-grid">
       <!-- පරිච්ඡේදය 01 -->
       <a href="parichchedaya-01.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="../../images/ch01-poster.svg" alt="පරිච්ඡේදය 01">
-          <span class="year-tag">CH 01</span>
-          <span class="status-tag">කියවන්න</span>
-        </div>
         <div class="poster-info">
-          <h3>පළමු සෙනසුරාදා උදෑසන</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">CH 01</span>
+              <span class="status-tag">කියවන්න</span>
+            </div>
+            <h3>පළමු සෙනසුරාදා උදෑසන</h3>
+          </div>
           <span class="poster-meta">පරිච්ඡේදය 01</span>
         </div>
       </a>
 
       <!-- පරිච්ඡේදය 02 -->
       <a href="parichchedaya-02.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="../../images/ch02-poster.svg" alt="පරිච්ඡේදය 02">
-          <span class="year-tag">CH 02</span>
-          <span class="status-tag">කියවන්න</span>
-        </div>
         <div class="poster-info">
-          <h3>පන්ති කාමරයේ මිතුරු හමුව</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">CH 02</span>
+              <span class="status-tag">කියවන්න</span>
+            </div>
+            <h3>වැස්සකින් ඇරඹුණු වෙනස</h3>
+          </div>
           <span class="poster-meta">පරිච්ඡේදය 02</span>
         </div>
       </a>
 
       <!-- 3 වන පරිච්ඡේදය එකතු කරන විට පහත කොටස Copy කර Paste කරන්න:
       <a href="parichchedaya-03.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="../../images/ch01-poster.svg" alt="පරිච්ඡේදය 03">
-          <span class="year-tag">CH 03</span>
-          <span class="status-tag">කියවන්න</span>
-        </div>
         <div class="poster-info">
-          <h3>3 වන පරිච්ඡේදයේ නම</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">CH 03</span>
+              <span class="status-tag">කියවන්න</span>
+            </div>
+            <h3>3 වන පරිච්ඡේදයේ නම</h3>
+          </div>
           <span class="poster-meta">පරිච්ඡේදය 03</span>
         </div>
       </a>

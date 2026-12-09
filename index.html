@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>මාගේ ජීවිතය..... | ජීවිත මතක සහ කෙටි කතා එකතුව</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Overrides for text-only cards without images */
+    .hero-grid {
+      grid-template-columns: 1fr;
+    }
+    .card-badges {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .card-badges .year-tag,
+    .card-badges .status-tag {
+      position: static;
+      display: inline-block;
+    }
+  </style>
 </head>
 <body>
 
@@ -24,17 +40,6 @@
     </div>
   </header>
 
-  <!-- Quick Category Strip -->
-  <div class="category-strip">
-    <div class="category-inner">
-      <span class="category-label">කාණ්ඩ:</span>
-      <a href="#all-stories" class="cat-chip">සියලුම කතා</a>
-      <a href="#sipwin-section" class="cat-chip">පන්ති මතක</a>
-      <a href="#sipwin-chapters" class="cat-chip">පරිච්ඡේද (02)</a>
-      <a href="#about" class="cat-chip">ජීවිත සටහන්</a>
-    </div>
-  </div>
-
   <!-- Featured Hero Spotlight -->
   <section class="hero-spotlight">
     <div class="hero-grid">
@@ -46,9 +51,6 @@
           <a href="stories/senasurada-sipwin-mathaka/parichchedaya-01.html" class="btn-accent">පරිච්ඡේදය 01 කියවන්න →</a>
           <a href="stories/senasurada-sipwin-mathaka/index.html" class="btn-ghost">පරිච්ඡේද ලැයිස්තුව</a>
         </div>
-      </div>
-      <div class="hero-poster-box">
-        <img src="images/sipwin-poster.svg" alt="සෙනසුරාදා සිප්වින් මතක කවරය">
       </div>
     </div>
   </section>
@@ -68,26 +70,28 @@
     <div class="poster-grid">
       <!-- Card 1: සෙනසුරාදා සිප්වින් මතක... -->
       <a href="stories/senasurada-sipwin-mathaka/index.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="images/sipwin-poster.svg" alt="සෙනසුරාදා සිප්වින් මතක">
-          <span class="year-tag">2026</span>
-          <span class="status-tag">පරිච්ඡේද 02</span>
-        </div>
         <div class="poster-info">
-          <h3>සෙනසුරාදා සිප්වින් මතක...</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">2026</span>
+              <span class="status-tag">පරිච්ඡේද 02</span>
+            </div>
+            <h3>සෙනසුරාදා සිප්වින් මතක...</h3>
+          </div>
           <span class="poster-meta">කතා මාලාව 01 • පන්ති මතක</span>
         </div>
       </a>
 
       <!-- අනාගතයේදී අලුත් කතාවක් එකතු කරන විට පහත Card එක Copy කර Paste කරන්න:
       <a href="stories/aluth-kathawa/index.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="images/hero-poster.svg" alt="අලුත් කතාව">
-          <span class="year-tag">2026</span>
-          <span class="status-tag">පරිච්ඡේද 01</span>
-        </div>
         <div class="poster-info">
-          <h3>අලුත් කතාවේ නම</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">2026</span>
+              <span class="status-tag">පරිච්ඡේද 01</span>
+            </div>
+            <h3>අලුත් කතාවේ නම</h3>
+          </div>
           <span class="poster-meta">කතා මාලාව 02 • ජීවිත මතක</span>
         </div>
       </a>
@@ -105,25 +109,27 @@
 
     <div class="poster-grid">
       <a href="stories/senasurada-sipwin-mathaka/parichchedaya-01.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="images/ch01-poster.svg" alt="පරිච්ඡේදය 01">
-          <span class="year-tag">CH 01</span>
-          <span class="status-tag">කියවන්න</span>
-        </div>
         <div class="poster-info">
-          <h3>පරිච්ඡේදය 01: පළමු සෙනසුරාදා උදෑසන</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">CH 01</span>
+              <span class="status-tag">කියවන්න</span>
+            </div>
+            <h3>පරිච්ඡේදය 01: පළමු සෙනසුරාදා උදෑසන</h3>
+          </div>
           <span class="poster-meta">සෙනසුරාදා සිප්වින් මතක...</span>
         </div>
       </a>
 
       <a href="stories/senasurada-sipwin-mathaka/parichchedaya-02.html" class="poster-card">
-        <div class="poster-thumb">
-          <img src="images/ch02-poster.svg" alt="පරිච්ඡේදය 02">
-          <span class="year-tag">CH 02</span>
-          <span class="status-tag">කියවන්න</span>
-        </div>
         <div class="poster-info">
-          <h3>පරිච්ඡේදය 02: පන්ති කාමරයේ මිතුරු හමුව</h3>
+          <div>
+            <div class="card-badges">
+              <span class="year-tag">CH 02</span>
+              <span class="status-tag">කියවන්න</span>
+            </div>
+            <h3>පරිච්ඡේදය 02: වැස්සකින් ඇරඹුණු වෙනස</h3>
+          </div>
           <span class="poster-meta">සෙනසුරාදා සිප්වින් මතක...</span>
         </div>
       </a>
